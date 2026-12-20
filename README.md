@@ -48,4 +48,4 @@
 
 - **LinkedIn :** [linkedin.com/in/celina-el-sisi](https://linkedin.com/in/celina-el-sisi)
 - **Email :** els.celina.6@gmail.com
-- **Langues :** Français (Langue maternelle), Anglais (C1 - TOEIC 945), Espagnol (B2), Japonais (JLPT N5)
+- **Langues :** Français (Langue maternelle), Anglais (C1 - TOEIC 945), Espagnol (B2), Japonais (JLPT N4)
